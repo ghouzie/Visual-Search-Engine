@@ -12,3 +12,5 @@ Stack
 - scikit-learn NearestNeighbors: cosine similarity search
 - Streamlit: the web interface
 - Trained/searched on the Tanishq Jewellery Dataset (rings & necklaces)
+
+https://visualsearching.streamlit.app/
